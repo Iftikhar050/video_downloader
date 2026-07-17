@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Universal Video Downloader
 
 A modern, production-ready web application for downloading videos from YouTube, Instagram, Facebook, and TikTok. Built with **FastAPI** + **React** + **yt-dlp**.
@@ -290,3 +291,6 @@ uvicorn app.main:app --host 0.0.0.0 --port 8000
 This project is for **personal and educational use only**. Please respect the terms of service of the platforms you download from and comply with applicable copyright laws.
 
 MIT License — see [LICENSE](LICENSE) for details.
+=======
+# video_downloader
+>>>>>>> bbe97e4d47b2187048211b984c871dd4a09ef79f
