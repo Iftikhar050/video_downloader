@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://universal-video-downloader.app/sitemap.xml
